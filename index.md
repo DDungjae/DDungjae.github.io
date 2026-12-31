@@ -29,7 +29,7 @@ and my [CV (PDF)](/assets/files/Jaewon_Seo_CV.pdf) below. The fastest way to rea
 
 ## Experience
 
-- **Research Intern, System Intelligence Laboratory, KAIST, Dec 2026–Present**
+- **Undergraduate Intern, System Intelligence Laboratory, KAIST, Dec 2026–Present**
 - **Artificial Intelligence Engineer Intern, Samsung Fire & Marine Insurance, Jun–Aug 2026**
   - Developed AI technologies for applications in the insurance domain
 - **Software Engineer Intern, Nadoomodoo Inc., Jan–Jun 2026**
