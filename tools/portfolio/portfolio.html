@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+<head>
+<!-- 포트폴리오 제출용 한 장짜리 안내문 원본. 고친 뒤 tools/portfolio/build_portfolio.bat 실행
+     → assets/files/Jaewon_Seo_Portfolio.pdf.
+     사이트에 새 프로젝트/과목/논문 주제가 생기면 여기 목록도 같이 고칠 것 (CLAUDE.md "포트폴리오 안내 PDF"). -->
+<meta charset="utf-8">
+<title>Jaewon Seo Portfolio</title>
+<style>
+  @page { size: Letter; margin: 0.9in 0.95in; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #111;
+    font-size: 11pt;
+    line-height: 1.45;
+    margin: 0;
+  }
+  a { color: #1a4f8b; text-decoration: underline; text-decoration-thickness: 0.5pt; text-underline-offset: 1.5pt; }
+  .name { text-align: center; font-size: 26pt; font-weight: bold; letter-spacing: 1px; margin-bottom: 2pt; }
+  .subtitle { text-align: center; font-size: 11pt; font-style: italic; color: #444; margin-bottom: 28pt; }
+  .hero {
+    border: 1pt solid #1a4f8b;
+    border-radius: 6pt;
+    padding: 16pt 18pt;
+    text-align: center;
+    margin-bottom: 26pt;
+  }
+  .hero .label { font-size: 10.5pt; color: #444; margin-bottom: 6pt; }
+  .hero .url { font-size: 20pt; font-weight: bold; }
+  .hero .url a { text-decoration-thickness: 1pt; text-underline-offset: 3pt; }
+  .hero .note { font-size: 9.5pt; color: #666; margin-top: 8pt; }
+  h2 {
+    font-size: 10.5pt;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-bottom: 0.75pt solid #111;
+    padding-bottom: 2pt;
+    margin: 0 0 8pt 0;
+  }
+  .item { margin-bottom: 11pt; }
+  .item .head { display: flex; justify-content: space-between; align-items: baseline; }
+  .item .title { font-weight: bold; }
+  .item .link { font-size: 9.5pt; }
+  .item .desc { margin-top: 2pt; color: #222; }
+  .item ul { margin: 3pt 0 0 0; padding-left: 16pt; }
+  .item li { margin-bottom: 1pt; }
+  .footer { margin-top: 22pt; text-align: center; font-size: 10pt; color: #444; }
+</style>
+</head>
+<body>
+
+<div class="name">JAEWON SEO</div>
+<div class="subtitle">Portfolio</div>
+
+<div class="hero">
+  <div class="label">My portfolio is available on my personal website</div>
+  <div class="url"><a href="https://ddungjae.github.io">ddungjae.github.io</a></div>
+  <div class="note">Click the link above to open the website.</div>
+</div>
+
+<h2>What you will find</h2>
+
+<div class="item">
+  <div class="head"><span class="title">About &amp; CV</span><span class="link"><a href="https://ddungjae.github.io/">ddungjae.github.io</a></span></div>
+  <div class="desc">Education, experience, awards and skills. A PDF version of the CV can be downloaded <a href="https://ddungjae.github.io/assets/files/Jaewon_Seo_CV.pdf">here</a>.</div>
+</div>
+
+<div class="item">
+  <div class="head"><span class="title">Projects</span><span class="link"><a href="https://ddungjae.github.io/projects/">ddungjae.github.io/projects</a></span></div>
+  <div class="desc">Write-ups of competitions and research internships, covering the problem, approach and results.</div>
+  <ul>
+    <li>BARAM 2026 &mdash; Wind power generation forecasting AI competition (Excellence Award)</li>
+    <li>KoMaP AI Competition 2026 &mdash; Microstructure segmentation of Al-Si-Ni alloy images</li>
+    <li>OIBC Big Data Challenge 2024 &mdash; System marginal price forecasting (Honorable Mention)</li>
+    <li>FBDA Lab, POSTECH (2025) &mdash; Factor-and-idiosyncratic VAR for high-dimensional volatility</li>
+    <li>SDS Lab, POSTECH (2024&ndash;2025) &mdash; Diffusion model guidance methods</li>
+  </ul>
+</div>
+
+<div class="item">
+  <div class="head"><span class="title">Paper Reviews</span><span class="link"><a href="https://ddungjae.github.io/posts/">ddungjae.github.io/posts</a></span></div>
+  <div class="desc">Reviews of papers on diffusion and score-based generative models, neural ODEs and continuous normalizing flows, LLM reasoning (Chain-of-Thought, Self-Consistency), parameter-efficient fine-tuning (LoRA, PiSSA), and foundational deep learning (Transformer, Adam, AlexNet, U-Net).</div>
+</div>
+
+<div class="item">
+  <div class="head"><span class="title">Lecture Notes</span><span class="link"><a href="https://ddungjae.github.io/lectures/">ddungjae.github.io/lectures</a></span></div>
+  <div class="desc">Weekly study notes from courses.</div>
+  <ul>
+    <li>MATH530 &mdash; Mathematical Statistics (POSTECH)</li>
+    <li>MATH442 &mdash; Mathematics for AI (POSTECH)</li>
+    <li>MIT 6.7960 &mdash; Deep Learning (MIT OpenCourseWare)</li>
+  </ul>
+</div>
+
+<div class="footer">Contact: <a href="mailto:seojw115@postech.ac.kr">seojw115@postech.ac.kr</a></div>
+
+</body>
+</html>

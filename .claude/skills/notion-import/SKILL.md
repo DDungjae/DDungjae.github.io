@@ -139,6 +139,10 @@ bundle exec jekyll build 2>&1 | grep -iE "error|warning|done in"
   경고가 있었으면 그 내용을 사용자에게 알립니다.
 - 커밋·푸시는 **사용자가 올려달라고 했을 때만** 합니다. 커밋 메시지는 `post: <제목>` 또는 `project: <제목>`.
   푸시 뒤 GitHub Pages 빌드(약 1분)를 기다렸다가 실제 주소가 200 인지 확인합니다.
+- **포트폴리오 안내 PDF 도 확인합니다** (`tools/portfolio/portfolio.html`). 새 프로젝트, 새 과목,
+  기존 소개에 없는 새 논문 주제가 생겼으면 목록을 고치고 `tools\portfolio\build_portfolio.bat` 으로
+  다시 빌드하고, 바뀐 `assets/files/Jaewon_Seo_Portfolio.pdf` 도 같이 커밋합니다.
+  자세한 기준은 `CLAUDE.md` "포트폴리오 안내 PDF".
 
 ## 노션 export 의 특징 (스크립트가 처리하는 것)
 
