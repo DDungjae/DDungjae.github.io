@@ -24,8 +24,7 @@ and my [CV (PDF)](/assets/files/Jaewon_Seo_CV.pdf) below. The fastest way to rea
 ## Education
 
 - **B.S. in Industrial and Management Engineering, POSTECH, 2023–Aug 2027 (expected)**
-  - Double major in Mathematics
-  - GPA: 3.73/4.3
+  - Double major in Mathematics (GPA: 3.73/4.3)
 
 ## Experience
 

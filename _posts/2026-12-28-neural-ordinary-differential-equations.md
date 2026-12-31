@@ -5,12 +5,14 @@ excerpt: "Ricky T.Q. Chen et al., NeurIPS 2018"
 categories: ["paper-review"]
 tags: ["ODE", "generative-model"]
 header:
-  teaser: /assets/images/neural-ordinary-differential-equations/adjoint-algorithm.png
+  teaser: /assets/images/neural-ordinary-differential-equations/resnet-vs-ode.png
 ---
 
 [https://arxiv.org/pdf/1806.07366](https://arxiv.org/pdf/1806.07366)
 
 ### Introduction
+
+![Figure 1: Residual network와 ODE network 비교](/assets/images/neural-ordinary-differential-equations/resnet-vs-ode.png)
 
 Residual network나 RNN과 같은 모델은 여러 hidden state의 값을 이전 hidden state의 값을 반영해 업데이트 하는 과정으로 구성되었다.
 
